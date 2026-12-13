@@ -648,5 +648,5 @@ LQ-KKX,Santiago del Estero,E0B2D8,2026-12-13 08:32,2026-12-13 09:05,33,ROS (Rosa
 LQ-KKX,Santiago del Estero,E0B2D8,2026-12-13 09:51,2026-12-13 10:45,54,AEP (Buenos Aires) · estimado,(fuera de cobertura),SABE,,-34.559419,-58.415536,-32.883197,-61.245528,30000,53
 LV-KJY,Santa Cruz,E0B299,2026-12-13 11:09,2026-12-13 11:18,8,CRD (Comodoro Rivadavia) · estimado,CRD (Comodoro Rivadavia) · estimado,SAVC,SAVC,-45.786941,-67.463355,-45.786941,-67.463355,8975,9
 LV-KJY,Santa Cruz,E0B299,2026-12-13 11:58,2026-12-13 12:02,3,CRD (Comodoro Rivadavia) · estimado,(fuera de cobertura),SAVC,,-45.786941,-67.463355,-45.664352,-67.277259,10275,4
-LV-BBG,Misiones,E1028C,2026-12-13 12:37,2026-12-13 13:07,30,ROS (Rosario) · estimado,(en vuelo),SAAR,,-32.9036,-60.785,-34.463832,-58.601818,39000,29
-LV-KJY,Santa Cruz,E0B299,2026-12-13 12:50,2026-12-13 13:17,27,VDM (Viedma / Carmen de Patagones) · estimado,(en vuelo),SAVV,,-40.8692,-63.0004,-38.573417,-62.025208,41000,26
+LV-BBG,Misiones,E1028C,2026-12-13 12:37,2026-12-13 13:07,30,ROS (Rosario) · estimado,EPA (El Palomar) · estimado,SAAR,SADP,-32.9036,-60.785,-34.6099,-58.6126,39000,29
+LV-KJY,Santa Cruz,E0B299,2026-12-13 12:50,2026-12-13 13:27,37,VDM (Viedma / Carmen de Patagones) · estimado,(en vuelo),SAVV,,-40.8692,-63.0004,-37.658666,-61.209611,41000,35
